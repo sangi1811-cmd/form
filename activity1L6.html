@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head><title>my doctor's appointment form</title></head>
+    <body>
+        <center>
+        <h1>HOSPITAL ADMISSION FORM</h1>
+        <p>please fill out the following details</p>
+    </center>
+        <hr>
+
+        <form>
+            <fieldset>
+                <legend>personal details</legend>
+            
+
+            <label>name</label>
+            <input type="name" placeholder="enter your full name"/><br><br><br>
+
+            <label>patient ID</label>
+            <input type="password" placeholder="enter your ID"/><br><br><br>
+
+            <label>date of birth</label>
+            <input type="date" />
+
+            </fieldset><br>
+
+            <fieldset>
+                <legend>your visit </legend>
+
+                <label>select your doctor</label>
+                <select id ="doctor">
+                    <option value="">--select your doctor--</option>
+                    <option value="Dr.holland">Dr.holland-cardiologist</option>
+                    <option value="Dr.Lee">Dr.Lee-orthologist</option>
+                    <option value="Dr.samantha">Dr.samantha-ophthalmologist</option>
+                </select><br><br>
+                <label>purpose of visit</label>
+
+                <input type="radio" name="resaon" value="eye pain">eye pain<br>
+                <input type="radio" name="reason" value="shoulder pain">shoulder pain<br>
+                <input type="radio" name="reason" value="heart problems">heart problems<br>
+                <input type="radio " name="reason" value="high blood pressure ">high blood pressure<br><br>
+
+                <label>signs and symptoms</label>
+                <textarea rows="7" cols="50" placeholder="eg;pain in left leg"></textarea><br><br>
+                    <label>your preferred day of visit</label>
+                    <input type="checkbox" value="monday" >monday<br>
+                    <input type="checkbox" value="tuesday">tuesday<br>
+
+                    <input type="button" value="click here to submit">
+
+
+
+            </fieldset>
+        </form>
+
+
+
+    </body>
+</html>
